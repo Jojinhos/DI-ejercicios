@@ -25,24 +25,7 @@ aside, main{
     margin:10px;
    
 }
-header{
-    justify-content: space-between;
-    align-items: center;
-    display:flex;
-    color:white;
-    border-radius: 0;
-    background: linear-gradient(178deg,rgba(245, 0, 0, 1) 31%, rgba(102, 0, 10, 1) 100%);
 
-    box-shadow: 6px -6px 10px 9px #8c8c8c;
-    /* GRID*/
-    grid-area:cabecera;
-    position: sticky;
-
-}
-header h1{
-    margin:0;
-    font-size: 40px;
-}
 .login{
     position: relative;
     right:20px;
